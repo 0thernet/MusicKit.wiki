@@ -4,3 +4,4 @@
 * [A Temporal Generative Graph Grammar for Harmonic and Metrical Structure](http://hdl.handle.net/2027/spo.bbp2372.2013.022)
 * [Functional Generation of Harmony and Melody](http://dreixel.net/research/pdf/fghm.pdf)
 * [Euterpea](http://haskell.cs.yale.edu/euterpea/)
+* [Don Knuth - Constraint Based Composition](https://m.youtube.com/watch?v=e_1a6bHGQGo)
