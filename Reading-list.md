@@ -5,3 +5,4 @@
 * [Functional Generation of Harmony and Melody](http://dreixel.net/research/pdf/fghm.pdf)
 * [Euterpea](http://haskell.cs.yale.edu/euterpea/)
 * [Don Knuth - Constraint Based Composition](https://m.youtube.com/watch?v=e_1a6bHGQGo)
+* [Hook Theory](http://www.hooktheory.com/blog/i-analyzed-the-chords-of-1300-popular-songs-for-patterns-this-is-what-i-found/)
