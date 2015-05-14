@@ -6,3 +6,6 @@
 * [Euterpea](http://haskell.cs.yale.edu/euterpea/)
 * [Don Knuth - Constraint Based Composition](https://m.youtube.com/watch?v=e_1a6bHGQGo)
 * [Hook Theory](http://www.hooktheory.com/blog/i-analyzed-the-chords-of-1300-popular-songs-for-patterns-this-is-what-i-found/)
+* [Chordino](http://isophonics.net/nnls-chroma)
+* [Clam - Chordata](http://clam-project.org/)
+* [LabROSA Chord Recognition](http://labrosa.ee.columbia.edu/projects/chords/)
