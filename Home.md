@@ -1,7 +1,10 @@
-To generate `FrameworkOverview.md`:
+After editing `MusicKit.playground`:
 ```
-$ cd Documentation
-$ ruby gen.rb
+$ rake docgen
+```
+After editing `ChordQuality.swift`:
+```
+$ rake codegen
 ```
  
 **[Reading List](Reading List)**
