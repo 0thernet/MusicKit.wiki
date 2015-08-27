@@ -11,5 +11,5 @@
 * [LabROSA – Chord Recognition](http://labrosa.ee.columbia.edu/projects/chords/)
 * [Donya Quick – Kulitta](http://donyaquick.com/dissertation/)
 
-### Loosely related
+##### Loosely related
 * [Semantic Shape Editing Using Deformation Handles](http://www.meyumer.com/semantic_editing.html)
