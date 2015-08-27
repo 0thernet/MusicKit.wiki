@@ -9,6 +9,7 @@
 * [Chordino](http://isophonics.net/nnls-chroma)
 * [Clam - Chordata](http://clam-project.org/)
 * [LabROSA Chord Recognition](http://labrosa.ee.columbia.edu/projects/chords/)
+* [Kulitta](http://donyaquick.com/dissertation/)
 
 ### Loosely related / inspiring
 * [Semantic Shape Editing Using Deformation Handles](http://www.meyumer.com/semantic_editing.html)
