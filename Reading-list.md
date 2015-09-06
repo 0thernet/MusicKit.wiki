@@ -10,6 +10,7 @@
 * [Clam - Chordata](http://clam-project.org/)
 * [LabROSA – Chord Recognition](http://labrosa.ee.columbia.edu/projects/chords/)
 * [Donya Quick – Kulitta](http://donyaquick.com/dissertation/)
+* [Alda – music programming language](http://daveyarwood.github.io/alda/2015/09/05/alda-a-manifesto-and-gentle-introduction/)
 
 ##### Loosely related
 * [Semantic Shape Editing Using Deformation Handles](http://www.meyumer.com/semantic_editing.html)
