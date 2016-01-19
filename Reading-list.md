@@ -1,3 +1,5 @@
+##### Music theory U PL
+
 * [Chroma and Tonality](http://www.nyu.edu/classes/bello/MIR_files/tonality.pdf)
 * [Musical Symbolic Representations and Spatial Computing](http://www.lacl.fr/~lbigo/_media/thesis_defense.pdf)
 * [Computing with Chord Spaces](http://hdl.handle.net/2027/spo.bbp2372.2012.082)
@@ -14,3 +16,8 @@
 
 ##### Loosely related
 * [Semantic Shape Editing Using Deformation Handles](http://www.meyumer.com/semantic_editing.html)
+* [Swift-AI](https://github.com/collinhundley/Swift-AI)
+
+##### MIDI
+* [MIDI library: MIKMIDI](https://github.com/mixedinkey-opensource/MIKMIDI)
+* [MIDIPacket reflection](http://design.featherless.software/enumerate-messages-midipacket-swift-reflection/)
